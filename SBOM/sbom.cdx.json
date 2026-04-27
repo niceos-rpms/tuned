@@ -1,0 +1,202 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/redhat-performance/tuned"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND CC-BY-SA-3.0"
+          }
+        }
+      ],
+      "name": "tuned",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tuned"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.25.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "14fc266c748a4901b6a892e7df45ce3939cdcdbab75efc91f8256e0f00933092"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fb7bc243b9153ff4630aa35d592c0355258754b7fc2f5e3404ba4f9313d05a90"
+        }
+      ],
+      "purl": "pkg:rpm/tuned@2.25.1-1",
+      "type": "library",
+      "version": "2.25.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "ffdd57d37fadcba78df1910b340b1a35ffa15245b84a3cabe86c4a0625928375"
+        }
+      ],
+      "name": "v2.25.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/redhat-performance/tuned/archive/refs/tags/v2.25.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "v2.25.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f9adb61d977e90024f69cee4fed2a510384093b9867b4085f58d088f048a0cdd"
+        }
+      ],
+      "name": "0001-realtime-Modify-hung_task-detection-param.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-realtime-Modify-hung_task-detection-param.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-realtime-Modify-hung_task-detection-param.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "04551ab877df33311c56bf7e7ef848b6febdce8233a78f2501a674443ab9de17"
+        }
+      ],
+      "name": "0001-tuned-don-t-verify-irq-0-on-x86_64.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "5"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-tuned-don-t-verify-irq-0-on-x86_64.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-tuned-don-t-verify-irq-0-on-x86_64.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fcea2e57513813cb1522e8c87c4c58d9890b8204829dffe4a8858bfda7050c04"
+        }
+      ],
+      "name": "0001-add-support-for-sched-kernel-cmdline-parameter.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "7"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-add-support-for-sched-kernel-cmdline-parameter.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-add-support-for-sched-kernel-cmdline-parameter.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/redhat-performance/tuned"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later AND CC-BY-SA-3.0"
+          }
+        }
+      ],
+      "name": "tuned",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "tuned"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.25.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "14fc266c748a4901b6a892e7df45ce3939cdcdbab75efc91f8256e0f00933092"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "fb7bc243b9153ff4630aa35d592c0355258754b7fc2f5e3404ba4f9313d05a90"
+        }
+      ],
+      "purl": "pkg:rpm/tuned@2.25.1-1",
+      "type": "library",
+      "version": "2.25.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,159 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:redhat-performance:tuned:*:*:*:*:*:*:*:*",
+      "reason": "github redhat-performance/tuned"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:tuned:tuned:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "systemd-devel"
+    ],
+    "Requires": [
+      "dbus-python3",
+      "ethtool",
+      "gawk",
+      "irqbalance",
+      "linux-python3-perf",
+      "polkit",
+      "python3-configobj",
+      "python3-dbus",
+      "python3-decorator",
+      "python3-ethtool",
+      "python3-linux-procfs",
+      "python3-pygobject",
+      "python3-pyudev",
+      "python3-schedutils",
+      "systemd",
+      "systemtap",
+      "tuned = 2.25.1-1",
+      "virt-what"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/tuned@2.25.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "fb7bc243b9153ff4630aa35d592c0355258754b7fc2f5e3404ba4f9313d05a90",
+  "metadata_format": 2,
+  "package_dir": "tuned",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/tuned.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "v2.25.1.tar.gz",
+        "gost12": "a70e8592e9f4618fb74fb360ceb113fd833d7ac427868027766d8bc30cfd4040",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "v2.25.1.tar.gz",
+        "remote_url": "https://github.com/redhat-performance/tuned/archive/refs/tags/v2.25.1.tar.gz",
+        "sha256": "ffdd57d37fadcba78df1910b340b1a35ffa15245b84a3cabe86c4a0625928375",
+        "size": 268726,
+        "token": "https://github.com/redhat-performance/tuned/archive/refs/tags/v2.25.1.tar.gz",
+        "wanted": "v2.25.1.tar.gz"
+      },
+      {
+        "dst_name": "0001-realtime-Modify-hung_task-detection-param.patch",
+        "gost12": "ff564266125b3007e71ee143fc22049f6452f7f7b8267ddefb5c49cc9a98fd89",
+        "index": 4,
+        "kind": "Patch",
+        "pool_path": "0001-realtime-Modify-hung_task-detection-param.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-realtime-Modify-hung_task-detection-param.patch",
+        "sha256": "f9adb61d977e90024f69cee4fed2a510384093b9867b4085f58d088f048a0cdd",
+        "size": 1095,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-realtime-Modify-hung_task-detection-param.patch",
+        "wanted": "0001-realtime-Modify-hung_task-detection-param.patch"
+      },
+      {
+        "dst_name": "0001-tuned-don-t-verify-irq-0-on-x86_64.patch",
+        "gost12": "5f151cbad7cdd69412173dc100891f3b8287b25fe616d2ebe101b545bb3c9006",
+        "index": 5,
+        "kind": "Patch",
+        "pool_path": "0001-tuned-don-t-verify-irq-0-on-x86_64.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-tuned-don-t-verify-irq-0-on-x86_64.patch",
+        "sha256": "04551ab877df33311c56bf7e7ef848b6febdce8233a78f2501a674443ab9de17",
+        "size": 3918,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-tuned-don-t-verify-irq-0-on-x86_64.patch",
+        "wanted": "0001-tuned-don-t-verify-irq-0-on-x86_64.patch"
+      },
+      {
+        "dst_name": "0001-add-support-for-sched-kernel-cmdline-parameter.patch",
+        "gost12": "18b66d4ca34277e2438adb8e6eacbb286a4c48c1fd729c4f72d32bf9fa5f3057",
+        "index": 7,
+        "kind": "Patch",
+        "pool_path": "0001-add-support-for-sched-kernel-cmdline-parameter.patch",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-add-support-for-sched-kernel-cmdline-parameter.patch",
+        "sha256": "fcea2e57513813cb1522e8c87c4c58d9890b8204829dffe4a8858bfda7050c04",
+        "size": 2526,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/6.0/SPECS/tuned/0001-add-support-for-sched-kernel-cmdline-parameter.patch",
+        "wanted": "0001-add-support-for-sched-kernel-cmdline-parameter.patch"
+      }
+    ],
+    "patches_total": 3,
+    "sources_total": 1,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.25.1-1",
+    "gost12": "f9f1c2c8cef2588916e39bbbbd2498d9ebd7c9c524eaa71fe0345d597fcb4775",
+    "license": "GPL-2.0-or-later AND CC-BY-SA-3.0",
+    "name_tag": "tuned",
+    "preprocessed_sha256": "eb96ddc47059b1441a7724c95f3c3bd37ecc56db4087770c5dbabd0f918366b2",
+    "release": "1",
+    "sha256": "14fc266c748a4901b6a892e7df45ce3939cdcdbab75efc91f8256e0f00933092",
+    "summary": "System performance optimization",
+    "url": "https://github.com/redhat-performance/tuned",
+    "version": "2.25.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "redhat-performance/tuned"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "raw.githubusercontent.com"
+    ]
+  }
+}

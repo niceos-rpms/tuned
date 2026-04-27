@@ -1,0 +1,4 @@
+fcea2e57513813cb1522e8c87c4c58d9890b8204829dffe4a8858bfda7050c04  0001-add-support-for-sched-kernel-cmdline-parameter.patch
+f9adb61d977e90024f69cee4fed2a510384093b9867b4085f58d088f048a0cdd  0001-realtime-Modify-hung_task-detection-param.patch
+04551ab877df33311c56bf7e7ef848b6febdce8233a78f2501a674443ab9de17  0001-tuned-don-t-verify-irq-0-on-x86_64.patch
+ffdd57d37fadcba78df1910b340b1a35ffa15245b84a3cabe86c4a0625928375  v2.25.1.tar.gz

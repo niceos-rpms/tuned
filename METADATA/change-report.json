@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "tuned",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.25.1-1",
+        "old": "2.25.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "tuned",
+        "old": "tuned"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.25.1",
+        "old": "2.25.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "0001-add-support-for-sched-kernel-cmdline-parameter.patch",
+        "0001-realtime-Modify-hung_task-detection-param.patch",
+        "0001-tuned-don-t-verify-irq-0-on-x86_64.patch",
+        "v2.25.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "14fc266c748a4901b6a892e7df45ce3939cdcdbab75efc91f8256e0f00933092",
+      "exists_in_core": true,
+      "new_sha256": "14fc266c748a4901b6a892e7df45ce3939cdcdbab75efc91f8256e0f00933092",
+      "old_lock_sha256": "14fc266c748a4901b6a892e7df45ce3939cdcdbab75efc91f8256e0f00933092"
+    },
+    "spec_file": "tuned.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "tuned",
+  "run_id": "20260427T175349Z"
+}
